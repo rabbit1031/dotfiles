@@ -8,15 +8,15 @@
     "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "Fable (Custom - Google: Gemini 4 Carbon)",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "google/gemini-4-neon[1m]",
     "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "Opus (Custom - Google: Gemini 4 Neon)",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "google/gemini-4-hydrogen[1m]",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "Sonnet (Custom - Google: Gemini 4 Hydrogen)",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "google/gemini-helium[1m]",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "Sonnet (Custom - Google: Gemini Helium)",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "google/gemini-3.8-flash[1m]",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME": "Haiku (Custom - Google: Gemini 3.8 Flash)",
     "ANTHROPIC_CUSTOM_MODEL_OPTION": "openai/gpt-6-luna[1m]",
     "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME": "GPT-6 Luna"
   },
   "apiKeyHelper": "op read 'op://Private/OpenRouter/coding-agent-api-key'",
-  "model": "google/gemini-4-hydrogen[1m]",
+  "model": "google/gemini-helium[1m]",
   "effortLevel": "medium",
   "statusLine": {
     "type": "command",
