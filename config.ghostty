@@ -18,6 +18,9 @@ window-height = 60
 
 macos-option-as-alt = left
 
+# https://ghostty.org/docs/features/ssh#shell-integration
+shell-integration-features = ssh-env,ssh-terminfo
+
 keybind = ctrl+shift+backslash=new_split:right
 keybind = ctrl+shift+minus=new_split:down
 keybind = ctrl+shift+h=goto_split:left
