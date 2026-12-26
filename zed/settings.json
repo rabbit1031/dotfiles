@@ -7,7 +7,30 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git": {
+    "stash_picker": {
+      "date_style": "absolute"
+    },
+    "blame": {
+      "date_style": "absolute"
+    },
+    "inline_blame": {
+      "location": "status_bar",
+      "date_style": "absolute"
+    },
+    "auto_fetch": {
+      "enabled": true
+    },
+    "date_format": "locale"
+  },
   "context_servers": {
+    "OpenRouter": {
+      "enabled": true,
+      "url": "https://mcp.openrouter.ai/mcp"
+    },
     "openai-docs": {
       "enabled": true,
       "url": "https://developers.openai.com/mcp"
@@ -64,7 +87,7 @@
     "active_encoding_button": "enabled",
   },
   "terminal": {
-    "font_size": 12.0,
+    "font_size": 11.0,
     "toolbar": {
       "breadcrumbs": false,
     },
@@ -94,41 +117,53 @@
   "language_models": {
   },
   "agent": {
+    "tool_permissions": {
+      "tools": {
+        "mcp:Notion:notion-fetch": {
+          "default": "allow"
+        },
+        "mcp:OpenRouter:list-model-endpoints": {
+          "default": "allow"
+        },
+        "mcp:OpenRouter:list-daily-model-rankings": {
+          "default": "allow"
+        },
+        "mcp:OpenRouter:list-benchmarks": {
+          "default": "allow"
+        },
+        "mcp:OpenRouter:get-model": {
+          "default": "allow"
+        },
+        "mcp:OpenRouter:list-models": {
+          "default": "allow"
+        }
+      }
+    },
+    "show_turn_stats": true,
     "threads_sidebar": {
+      "default_width": 300.0,
       "position": "right"
     },
     "message_editor_min_lines": 4,
     "use_modifier_to_send": false,
-    "thinking_display": "always_expanded",
-    "default_profile": "ask",
+    "thinking_display": "preview",
+    "default_profile": "write",
     "auto_compact": {
       "threshold": "90%"
     },
     "terminal_init_command": "",
     "default_model": {
-      "effort": "high",
+      "effort": "medium",
       "provider": "openrouter",
-      "model": "anthropic/claude-sonnet-5.5",
+      "model": "google/gemini-4-neon",
       "enable_thinking": true,
     },
     "dock": "right",
     "button": true,
     "favorite_models": [
       {
-        "provider": "openrouter",
-        "model": "google/gemini-3.8-flash",
-        "enable_thinking": true,
-        "effort": "medium"
-      },
-      {
         "provider": "openai-subscribed",
         "model": "gpt-6-luna",
-        "enable_thinking": true,
-        "effort": "medium"
-      },
-      {
-        "provider": "openrouter",
-        "model": "openai/gpt-6-sol",
         "enable_thinking": true,
         "effort": "medium"
       },
@@ -170,7 +205,37 @@
       },
       {
         "provider": "openrouter",
-        "model": "google/gemini-4-argon",
+        "model": "openai/gpt-6.1-terra",
+        "enable_thinking": true,
+        "effort": "medium"
+      },
+      {
+        "provider": "openrouter",
+        "model": "anthropic/claude-fable-5.2",
+        "enable_thinking": true,
+        "effort": "high"
+      },
+      {
+        "provider": "openrouter",
+        "model": "google/gemini-4-hydrogen",
+        "enable_thinking": true,
+        "effort": "medium"
+      },
+      {
+        "provider": "openrouter",
+        "model": "google/gemini-4-carbon",
+        "enable_thinking": true,
+        "effort": "medium"
+      },
+      {
+        "provider": "openrouter",
+        "model": "google/gemini-helium",
+        "enable_thinking": true,
+        "effort": "medium"
+      },
+      {
+        "provider": "openrouter",
+        "model": "google/gemini-4-neon",
         "enable_thinking": true,
         "effort": "medium"
       }
@@ -191,14 +256,9 @@
     "calt": false,
   },
   "agent_servers": {
-    "antigravity-acp": {
-      "default_config_options": {
-        "model": "gemini-3.8-flash-high"
-      },
-      "type": "registry"
-    },
     "claude-acp": {
       "default_config_options": {
+        "mode": "auto",
         "model": "opus"
       },
       "type": "registry",
