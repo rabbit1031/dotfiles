@@ -53,8 +53,8 @@ Claude Code を Anthropic 公式（OAuth/サブスクリプション）と OpenR
 
 Notion タスク・ノート管理ワークフロースキル集。
 
-- `Skill(kickoff)` — 依頼を「目的/背景・制約/成果物/完了条件」に構造化し、不足を確認、計画・タスク分解した上で Notion の Notes DB に `🤖 w/ Claude Code` タグで起票する。
-- `Skill(wrapup)` — セッションの決定・成果・残課題を整理し、対応する Notion Notes ページに追記する。
+- `Skill(kickoff)` — 依頼を「目的/背景・制約/成果物/完了条件」に構造化し、不足を確認、計画・タスク分解し、サブエージェントのレビューを経た上で Notion の Notes DB に `🤖 w/ Claude Code` タグで起票する。関連タスクは進行中にし、ノートの URL を設定する。
+- `Skill(wrapup)` — セッションの決定・成果・残課題を整理し、対応する Notion Notes ページに追記する。関連タスクのステータスも結果（完了・中止・中断）に応じて更新し、残課題は選択して Tasks に登録する。
 - `Skill(add-task)` — Notion Tasks の Inbox に新しいタスクを追加する。
 - `Skill(style)` — Notion 作業メモの文体ガイドラインを提供する（他スキルから参照）。
 
