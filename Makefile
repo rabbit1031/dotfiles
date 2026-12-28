@@ -67,7 +67,12 @@ link-claude:
 	$(call SAFE_LINK_DIR,$(DOTFILES_DIR)/agents/claude/plugins/notion-workflow/skills,$(HOME)/.claude-openrouter/skills)
 	@mkdir -pv $(HOME)/.config/ccstatusline
 	ln $(LN_FLAGS) $(DOTFILES_DIR)/agents/claude/ccstatusline-settings.json $(HOME)/.config/ccstatusline/settings.json
-	$(call SAFE_LINK_DIR,$(DOTFILES_DIR)/agents/claude/plugins/notion-workflow/skills,$(HOME)/.claude/skills)
+	@# ~/.claude/skills は実ディレクトリにして、スキルごとにリンク
+	@if [ -L "$(HOME)/.claude/skills" ]; then rm -f "$(HOME)/.claude/skills"; fi
+	@mkdir -pv $(HOME)/.claude/skills
+	@for d in $(DOTFILES_DIR)/agents/claude/plugins/notion-workflow/skills/* $(DOTFILES_DIR)/agents/claude/skills/*; do \
+		ln -sfvn "$$d" "$(HOME)/.claude/skills/$${d##*/}"; \
+	done
 
 link-codex:
 	@mkdir -pv $(HOME)/.codex
