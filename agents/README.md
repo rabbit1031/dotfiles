@@ -60,6 +60,12 @@ Notion タスク・ノート管理ワークフロースキル集。
 
 いずれも Notion への書き込み前に内容を提示し、承認を得てから実行する。
 
+### Skills
+
+`agents/claude/skills/` 配下のスキル。`make link-claude` でプラグインのスキルと並べて `~/.claude/skills/` にリンクする（OpenRouter 向けは対象外）。
+
+- `Skill(homebrew-update)` — Homebrew を更新し、指定したリポジトリの `Brewfile` に反映して push する。
+
 ### Statusline
 
 - [ステータスラインをカスタマイズする - Claude Code Docs](https://code.claude.com/docs/ja/statusline)
