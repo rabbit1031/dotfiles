@@ -123,7 +123,8 @@
         "metadata": {
           "display": "slider",
           "invert": "false",
-          "cursor": "true"
+          "cursor": "true",
+          "label": "Session: "
         }
       },
       {
@@ -135,9 +136,11 @@
         "type": "reset-timer",
         "color": "white",
         "metadata": {
+          "timezone": "local",
+          "hour12": "false",
+          "display": "time",
           "compact": "true",
-          "absolute": "true",
-          "timezone": "local"
+          "absolute": "true"
         }
       }
     ],
@@ -148,7 +151,7 @@
         "color": "brightBlack",
         "bold": false,
         "metadata": {
-          "display": "slider",
+          "display": "progress",
           "invert": "false",
           "cursor": "true"
         }
@@ -172,8 +175,6 @@
       }
     ]
   ],
-  "flexMode": "full",
-  "compactThreshold": 60,
   "colorLevel": 2,
   "defaultPaddingSide": "both",
   "inheritSeparatorColors": false,
