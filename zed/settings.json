@@ -162,89 +162,70 @@
     "button": true,
     "favorite_models": [
       {
-        "provider": "openai-subscribed",
-        "model": "gpt-6-luna",
+        "provider": "openrouter",
+        "model": "~anthropic/claude-fable-latest",
         "enable_thinking": true,
         "effort": "medium"
       },
       {
         "provider": "openrouter",
-        "model": "anthropic/claude-opus-5.5",
+        "model": "~anthropic/claude-opus-latest",
         "enable_thinking": true,
         "effort": "high"
       },
       {
         "provider": "openrouter",
-        "model": "openai/gpt-6-astra",
-        "enable_thinking": true,
-        "effort": "medium"
-      },
-      {
-        "provider": "openrouter",
-        "model": "anthropic/claude-fable-5.1",
+        "model": "~anthropic/claude-sonnet-latest",
         "enable_thinking": true,
         "effort": "high"
       },
       {
         "provider": "openrouter",
-        "model": "anthropic/claude-sonnet-5.5",
+        "model": "~anthropic/claude-haiku-latest",
         "enable_thinking": true,
         "effort": "high"
       },
       {
         "provider": "openrouter",
-        "model": "anthropic/claude-haiku-5.5",
+        "model": "~google/gemini-carbon-latest",
         "enable_thinking": true,
         "effort": "medium"
       },
       {
         "provider": "openrouter",
-        "model": "openai/gpt-6.1-sol",
-        "enable_thinking": true,
-        "effort": "medium"
-      },
-      {
-        "provider": "openrouter",
-        "model": "openai/gpt-6.1-terra",
-        "enable_thinking": true,
-        "effort": "medium"
-      },
-      {
-        "provider": "openrouter",
-        "model": "anthropic/claude-fable-5.2",
+        "model": "~google/gemini-neon-latest",
         "enable_thinking": true,
         "effort": "high"
       },
       {
         "provider": "openrouter",
-        "model": "google/gemini-4-hydrogen",
+        "model": "~google/gemini-helium-latest",
+        "enable_thinking": true,
+        "effort": "high"
+      },
+      {
+        "provider": "openrouter",
+        "model": "~openai/gpt-astra-latest",
         "enable_thinking": true,
         "effort": "medium"
       },
       {
         "provider": "openrouter",
-        "model": "google/gemini-4-carbon",
+        "model": "~openai/gpt-sol-latest",
         "enable_thinking": true,
-        "effort": "medium"
+        "effort": "high"
       },
       {
         "provider": "openrouter",
-        "model": "google/gemini-helium",
+        "model": "~openai/gpt-luna-latest",
         "enable_thinking": true,
-        "effort": "medium"
+        "effort": "high"
       },
-      {
-        "provider": "openrouter",
-        "model": "google/gemini-4-neon",
-        "enable_thinking": true,
-        "effort": "medium"
-      }
     ],
     "model_parameters": [],
     "commit_message_model": {
-      "effort": "medium",
-      "provider": "openai-subscribed",
-      "model": "gpt-6-luna",
+      "provider": "openrouter",
+      "model": "~google/gemini-helium-latest",
     },
   },
   "ui_font_family": ".SystemUIFont",
@@ -258,6 +239,7 @@
   "agent_servers": {
     "claude-acp": {
       "default_config_options": {
+        "effort": "high",
         "mode": "auto",
         "model": "opus"
       },
