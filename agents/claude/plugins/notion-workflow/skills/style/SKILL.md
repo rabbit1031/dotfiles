@@ -1,12 +1,12 @@
 ---
 name: style
-description: Notion に作業メモ・ノートを作成または更新する際に使用します（kickoff/wrapup や Notes DB への起票・追記を含む）。本文の文体（トンマナ）を本人の書き方＝体言止め・簡潔・コマンド中心に揃えます。
+description: Notion のタスクやノートの本文を作成または更新する際に使用します（add-task / kickoff / wrapup での Tasks・Notes への書き込みを含む）。本文の文体（トンマナ）を本人の書き方＝体言止め・簡潔・コマンド中心に揃えます。
 when_to_use: notion-create-pages または notion-update-page MCP ツールで Notion ページの本文を書く際は、必ずこのスキルのガイドラインを参照すること。
 ---
 
-# Notion 作業メモ 文体ガイド
+# Notion 文体ガイド
 
-Notion に作業メモを書き込む（`notion-create-pages` / `notion-update-page`）ときの本文の文体を、本人が書くドキュメントに合わせるための指針。定型見出し（`## 目的` 等）の構造は**維持**し、各セクションの**本文の文体だけ**を以下に寄せる。
+Notion のタスクやノートの本文を書く（`notion-create-pages` / `notion-update-page`）ときの文体を、本人が書くドキュメントに合わせるための指針。定型見出し（`## 目的` 等）の構造は**維持**し、各セクションの**本文の文体だけ**を以下に寄せる。
 
 ## 基本方針
 
@@ -37,6 +37,7 @@ $ jq '.permissions.allow' ~/.claude/settings.json
 
 ## 維持するもの（文体を寄せても崩さない）
 
-- kickoff の見出し: `## 目的` / `## 背景・制約` / `## 成果物` / `## 完了条件` / `## タスク分解`
+- add-task の見出し: `## 目的` / `## 背景・制約` / `## 完了条件`
+- kickoff の見出し: `## 計画`
 - wrapup の見出し: `## 決定事項` / `## 成果` / `## 残課題`
 - タスク分解のチェックボックス記法（`- [ ]`）
