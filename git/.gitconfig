@@ -10,3 +10,6 @@
 
 [ghq]
   root = ~/workspace
+
+[credential "https://github.com"]
+  useHttpPath = true
